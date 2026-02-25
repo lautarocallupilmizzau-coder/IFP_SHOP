@@ -86,3 +86,4 @@ Incluye correcciones, análisis y ampliaciones realizadas por el estudiante.
 
 ✔️ Estado del proyecto
 Completado — listo para revisión y ejecución por parte del profesor.
+<img width="789" height="790" alt="Captura de pantalla 2026-02-25 173223" src="https://github.com/user-attachments/assets/57e20645-4539-4d34-ac0c-d5234a4c2b33" />
