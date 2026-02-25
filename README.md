@@ -62,6 +62,7 @@ Estas ampliaciones permiten un modelo más completo y funcional.
 2. Seleccionar o crear una conexión.
 3. Abrir el archivo `IFP_SHOP_modificaciones.sql`.
 4. Ejecutar el script completo (icono del rayo).
+<img width="789" height="790" alt="Captura de pantalla 2026-02-25 173223" src="https://github.com/user-attachments/assets/155a4d52-57f4-4c7b-a726-cbadb1be2140" />
 
 El script incluye la sentencia:
 
@@ -86,4 +87,4 @@ Incluye correcciones, análisis y ampliaciones realizadas por el estudiante.
 
 ✔️ Estado del proyecto
 Completado — listo para revisión y ejecución por parte del profesor.
-<img width="789" height="790" alt="Captura de pantalla 2026-02-25 173223" src="https://github.com/user-attachments/assets/57e20645-4539-4d34-ac0c-d5234a4c2b33" />
+
